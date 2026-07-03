@@ -19,7 +19,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/dashboard"><Button>Open demo command centre <ArrowRight className="h-4 w-4" /></Button></Link>
-            <Link href="/login"><Button variant="secondary">Sign in</Button></Link>
+            <Link href="/sign-in"><Button variant="secondary">Sign in</Button></Link>
           </div>
         </section>
         <section className="rounded-lg border border-slate-200 bg-slate-50 p-5 shadow-sm">

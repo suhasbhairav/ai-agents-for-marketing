@@ -21,6 +21,14 @@ Think of it as:
 
 `AI marketing strategist` · `CRM opportunity engine` · `HubSpot campaign copilot` · `audience segmentation workspace` · `approval-first campaign builder` · `marketing analytics dashboard`
 
+## Product Screenshots
+
+![MarketingOS AI dashboard and command center](./image1.png)
+
+![MarketingOS AI agent workspace and execution trace](./image2.png)
+
+![MarketingOS AI campaign, audience, and approval workflow](./image3.png)
+
 ## Why This Exists
 
 Most marketing AI tools generate copy. Marketing teams need more than copy.
@@ -335,8 +343,8 @@ supabase/
 ### Product Pages
 
 - `/` - Product entry
-- `/login` - Clerk sign in
-- `/signup` - Clerk sign up
+- `/sign-in` - Clerk sign in
+- `/sign-up` - Clerk sign up
 - `/onboarding` - Workspace and brand setup
 - `/dashboard` - Marketing command center
 - `/agent` - Conversational multi-agent workspace
@@ -424,8 +432,8 @@ SUPABASE_SERVICE_ROLE_KEY=
 
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/login
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/signup
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/dashboard
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
 
